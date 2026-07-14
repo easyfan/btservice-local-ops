@@ -14,7 +14,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/easyfan/btservice-local-ops.git",
-        "sha": "0000000000000000000000000000000000000000"
+        "sha": "b0c7eb29254a5b289ed4a6dc05fc59035d697ce2"
       },
       "homepage": "https://github.com/easyfan/btservice-local-ops"
     }
