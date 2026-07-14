@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "btservice-local-ops",
+  "description": "Bootstrap and operate a containerized backtrader backtest service (btservice) on local Docker",
+  "owner": {
+    "name": "easyfan",
+    "email": "zhengfan@apache.org"
+  },
+  "plugins": [
+    {
+      "name": "btservice-local-ops",
+      "description": "1 agent. Dual-mode: §0 Bootstrap builds btservice from zero (checks colima/docker → git clone easyfan/backtrader → seed/build/up → smoke), then day-2 ops (5-dimension health check, run.sh lifecycle, job-level debugging, problem playbook). Local-only — strategy mode runs user code unsandboxed.",
+      "category": "workflow",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/easyfan/btservice-local-ops.git",
+        "sha": "0000000000000000000000000000000000000000"
+      },
+      "homepage": "https://github.com/easyfan/btservice-local-ops"
+    }
+  ]
+}

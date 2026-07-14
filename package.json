@@ -1,0 +1,23 @@
+{
+  "name": "btservice-local-ops",
+  "version": "1.0.0",
+  "description": "Bootstrap and operate a containerized backtrader backtest service (btservice) on local Docker — from zero (clone + build) through day-2 ops (health, lifecycle, job debugging)",
+  "keywords": [
+    "claude-code",
+    "backtrader",
+    "backtesting",
+    "docker",
+    "colima",
+    "ops",
+    "agent"
+  ],
+  "author": {
+    "name": "easyfan",
+    "email": "zhengfan@apache.org"
+  },
+  "license": "MIT",
+  "files": [
+    "agents/",
+    "install.sh"
+  ]
+}
